@@ -34,12 +34,6 @@ An interactive Power BI dashboard built for analyzing Delhi weather data using d
 
 ---
 
-## 📷 Dashboard Preview
-
-(Add dashboard screenshots here)
-
----
-
 ## 🚀 Project File
 
 - `DV_01_Delhi_Weather_Analytics_Dashboard.pbix`
